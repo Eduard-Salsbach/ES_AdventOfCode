@@ -46,7 +46,7 @@ class Day2 {
     }
 }
 fun main() {
-    val day2file = "2026/res/day2.txt"
-    Day2().runA(day2file)
-    Day2().runB(day2file)
+    val file = "2026/res/day2.txt"
+    Day2().runA(file)
+    Day2().runB(file)
 }
