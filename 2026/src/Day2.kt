@@ -1,14 +1,14 @@
 import java.util.concurrent.ConcurrentHashMap
 
 class Day2 {
-    fun runA() {
-        val instructions = AOCFileReader().getReader("2026/res/day2.txt").use { it.readLines() }[0]
+    fun runA(file: String) {
+        val instructions = AOCFileReader().getReader(file).use { it.readLines() }[0]
         val waypointPattern = "roygbv"
         println(findDistance(waypointPattern, instructions))
     }
 
-    fun runB(){
-        val instructions = AOCFileReader().getReader("2026/res/day2.txt").use { it.readLines() }[0]
+    fun runB(file: String){
+        val instructions = AOCFileReader().getReader(file).use { it.readLines() }[0]
         val waypointPattern = "roygbv"
         val colorOccurrences = ConcurrentHashMap<Char, Int>()
         for (waypoint in waypointPattern){
@@ -46,6 +46,7 @@ class Day2 {
     }
 }
 fun main() {
-    Day2().runA()
-    Day2().runB()
+    val day2file = "2026/res/day2.txt"
+    Day2().runA(day2file)
+    Day2().runB(day2file)
 }
